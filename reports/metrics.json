@@ -1,0 +1,165 @@
+{
+  "selected_model": "Word + char TF-IDF + Logistic Regression",
+  "selected_param": 2,
+  "dataset": {
+    "train": 19629,
+    "val": 4206,
+    "test": 4207,
+    "class_counts_all": {
+      "Major": 20706,
+      "Minor": 6445,
+      "Critical": 891
+    }
+  },
+  "validation_comparison": [
+    {
+      "model": "Majority-class baseline",
+      "input": "text",
+      "best_param": null,
+      "val_accuracy": 0.7385,
+      "val_macro_f1": 0.2832,
+      "val_critical_recall": 0.0
+    },
+    {
+      "model": "TF-IDF + Logistic Regression (summary only)",
+      "input": "summary_clean",
+      "best_param": 2,
+      "val_accuracy": 0.6429,
+      "val_macro_f1": 0.4553,
+      "val_critical_recall": 0.2556
+    },
+    {
+      "model": "TF-IDF + Complement Naive Bayes",
+      "input": "text",
+      "best_param": 0.1,
+      "val_accuracy": 0.6995,
+      "val_macro_f1": 0.4562,
+      "val_critical_recall": 0.1203
+    },
+    {
+      "model": "TF-IDF + Logistic Regression",
+      "input": "text",
+      "best_param": 1,
+      "val_accuracy": 0.6762,
+      "val_macro_f1": 0.4972,
+      "val_critical_recall": 0.2932
+    },
+    {
+      "model": "TF-IDF + Linear SVM",
+      "input": "text",
+      "best_param": 0.3,
+      "val_accuracy": 0.7397,
+      "val_macro_f1": 0.4715,
+      "val_critical_recall": 0.1053
+    },
+    {
+      "model": "Word + char TF-IDF + Logistic Regression",
+      "input": "text",
+      "best_param": 2,
+      "val_accuracy": 0.7054,
+      "val_macro_f1": 0.5063,
+      "val_critical_recall": 0.2331
+    }
+  ],
+  "critical_boost_validation": [
+    {
+      "boost": 1,
+      "accuracy": 0.7054,
+      "macro_f1": 0.5063,
+      "critical_recall": 0.2331
+    },
+    {
+      "boost": 1.5,
+      "accuracy": 0.6978,
+      "macro_f1": 0.5036,
+      "critical_recall": 0.2857
+    },
+    {
+      "boost": 2,
+      "accuracy": 0.6869,
+      "macro_f1": 0.4991,
+      "critical_recall": 0.3534
+    },
+    {
+      "boost": 2.5,
+      "accuracy": 0.6757,
+      "macro_f1": 0.4929,
+      "critical_recall": 0.4135
+    },
+    {
+      "boost": 3,
+      "accuracy": 0.6631,
+      "macro_f1": 0.4864,
+      "critical_recall": 0.4737
+    },
+    {
+      "boost": 4,
+      "accuracy": 0.636,
+      "macro_f1": 0.4668,
+      "critical_recall": 0.5263
+    },
+    {
+      "boost": 5,
+      "accuracy": 0.6155,
+      "macro_f1": 0.4567,
+      "critical_recall": 0.594
+    }
+  ],
+  "critical_boost_selected": 3,
+  "test": {
+    "accuracy": 0.7026,
+    "macro_f1": 0.4823,
+    "critical_recall": 0.1642
+  },
+  "test_high_critical_recall_mode": {
+    "accuracy": 0.6646,
+    "macro_f1": 0.4757,
+    "critical_recall": 0.3657
+  },
+  "test_confusion_matrix_high_critical_recall_mode": [
+    [
+      49,
+      66,
+      19
+    ],
+    [
+      302,
+      2271,
+      533
+    ],
+    [
+      77,
+      414,
+      476
+    ]
+  ],
+  "test_majority_baseline": {
+    "accuracy": 0.7383,
+    "macro_f1": 0.2831,
+    "critical_recall": 0.0
+  },
+  "test_confusion_matrix": {
+    "labels": [
+      "Critical",
+      "Major",
+      "Minor"
+    ],
+    "matrix": [
+      [
+        22,
+        89,
+        23
+      ],
+      [
+        103,
+        2435,
+        568
+      ],
+      [
+        14,
+        454,
+        499
+      ]
+    ]
+  }
+}

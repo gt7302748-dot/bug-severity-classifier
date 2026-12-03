@@ -1,0 +1,8 @@
+# scikit-learn is pinned because the saved model (models/severity_model.joblib) was trained with it
+scikit-learn==1.9.1
+pandas>=2.2
+numpy>=1.26
+joblib>=1.4
+matplotlib>=3.8
+streamlit>=1.40
+pytest>=8.0
